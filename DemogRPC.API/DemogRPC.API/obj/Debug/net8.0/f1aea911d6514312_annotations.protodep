@@ -1,0 +1,3 @@
+obj\Debug\net8.0\google\api/Annotations.cs \
+obj\Debug\net8.0\google\api/AnnotationsGrpc.cs: C:/Users/User/.nuget/packages/grpc.tools/2.72.0/build/native/include/google/protobuf/empty.proto\
+ google/api/annotations.proto

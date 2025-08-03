@@ -1,0 +1,76 @@
+syntax = "proto3";
+
+option csharp_namespace = "DemogRPC.API.Protos";
+
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+package product;
+
+message Product {
+  int32 id = 1;
+  string name = 2;
+  string description = 3;
+  double price = 4;
+}
+
+message GetProductRequest {
+  int32 id = 1;
+}
+
+message ProductListResponse {
+  repeated Product products = 1;
+}
+
+message CreateProductRequest {
+  string name = 1;
+  string description = 2;
+  double price = 3;
+}
+
+message UpdateProductRequest {
+  int32 id = 1;
+  string name = 2;
+  string description = 3;
+  double price = 4;
+}
+
+message DeleteProductRequest {
+  int32 id = 1;
+}
+
+service ProductProtoService {
+
+  rpc GetProductRepositoryById(GetProductRequest) returns (Product) {
+    option (google.api.http) = {
+      get: "/products/{id}"
+    };
+  }
+
+  rpc ListProductsRepository(google.protobuf.Empty) returns (ProductListResponse) {
+    option (google.api.http) = {
+      get: "/products"
+    };
+  }
+
+  rpc CreateProductRepository(CreateProductRequest) returns (Product) {
+    option (google.api.http) = {
+      post: "/products"
+      body: "*"
+    };
+  }
+
+  rpc UpdateProductRepository(UpdateProductRequest) returns (Product) {
+    option (google.api.http) = {
+      put: "/products/{id}"
+      body: "*"
+    };
+  }
+
+  rpc DeleteProductRepository(DeleteProductRequest) returns (google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/products/{id}"
+    };
+  }
+
+}

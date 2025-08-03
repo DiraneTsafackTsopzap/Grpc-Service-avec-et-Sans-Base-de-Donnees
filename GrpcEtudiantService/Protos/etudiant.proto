@@ -1,0 +1,38 @@
+syntax = "proto3";
+
+option csharp_namespace = "GrpcEtudiantService.Protos";
+
+
+
+service EtudiantRepos {
+  rpc AddOrUpdateEtudiant (EtudiantMessage) returns (EtudiantMessage);
+  rpc GetEtudiantById (EtudiantRequest) returns (EtudiantMessage);
+  rpc GetEtudiants (Empty) returns (EtudiantList);
+  rpc SoftDeleteEtudiant (EtudiantRequest) returns (DeleteResponse);
+  rpc HardDeleteEtudiant (EtudiantRequest) returns (EtudiantMessage);
+}
+
+
+
+message Empty {}
+
+message EtudiantRequest {
+  string id = 1;
+}
+
+message DeleteResponse {
+  bool success = 1;
+}
+
+message EtudiantMessage {
+  string id = 1;
+  string nom = 2;
+  string prenom = 3;
+  string ville = 4;
+  string created_at = 5;
+  string deleted_at = 6;
+}
+
+message EtudiantList {
+  repeated EtudiantMessage etudiants = 1;
+}

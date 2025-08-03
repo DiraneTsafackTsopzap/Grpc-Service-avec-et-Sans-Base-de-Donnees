@@ -1,0 +1,164 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\DemogRPC.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CB876384-18C1-4B87-BFB6-2A48F0588104}|DemogRPC.API\\DemogRPC.API.csproj|c:\\users\\user\\source\\repos\\demogrpc.api\\demogrpc.api\\google\\api\\annotations.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{CB876384-18C1-4B87-BFB6-2A48F0588104}|DemogRPC.API\\DemogRPC.API.csproj|solutionrelative:demogrpc.api\\google\\api\\annotations.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB876384-18C1-4B87-BFB6-2A48F0588104}|DemogRPC.API\\DemogRPC.API.csproj|c:\\users\\user\\source\\repos\\demogrpc.api\\demogrpc.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB876384-18C1-4B87-BFB6-2A48F0588104}|DemogRPC.API\\DemogRPC.API.csproj|solutionrelative:demogrpc.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB876384-18C1-4B87-BFB6-2A48F0588104}|DemogRPC.API\\DemogRPC.API.csproj|c:\\users\\user\\source\\repos\\demogrpc.api\\demogrpc.api\\services\\productservicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB876384-18C1-4B87-BFB6-2A48F0588104}|DemogRPC.API\\DemogRPC.API.csproj|solutionrelative:demogrpc.api\\services\\productservicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB876384-18C1-4B87-BFB6-2A48F0588104}|DemogRPC.API\\DemogRPC.API.csproj|c:\\users\\user\\source\\repos\\demogrpc.api\\demogrpc.api\\demogrpc.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CB876384-18C1-4B87-BFB6-2A48F0588104}|DemogRPC.API\\DemogRPC.API.csproj|solutionrelative:demogrpc.api\\demogrpc.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB876384-18C1-4B87-BFB6-2A48F0588104}|DemogRPC.API\\DemogRPC.API.csproj|c:\\users\\user\\source\\repos\\demogrpc.api\\demogrpc.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CB876384-18C1-4B87-BFB6-2A48F0588104}|DemogRPC.API\\DemogRPC.API.csproj|solutionrelative:demogrpc.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB876384-18C1-4B87-BFB6-2A48F0588104}|DemogRPC.API\\DemogRPC.API.csproj|c:\\users\\user\\source\\repos\\demogrpc.api\\demogrpc.api\\protos\\product.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{CB876384-18C1-4B87-BFB6-2A48F0588104}|DemogRPC.API\\DemogRPC.API.csproj|solutionrelative:demogrpc.api\\protos\\product.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:366515233:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "annotations.proto",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DemogRPC.API\\DemogRPC.API\\google\\api\\annotations.proto",
+              "RelativeDocumentMoniker": "DemogRPC.API\\google\\api\\annotations.proto",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DemogRPC.API\\DemogRPC.API\\google\\api\\annotations.proto",
+              "RelativeToolTip": "DemogRPC.API\\google\\api\\annotations.proto",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
+              "WhenOpened": "2025-08-03T14:23:24.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DemogRPC.API\\DemogRPC.API\\appsettings.json",
+              "RelativeDocumentMoniker": "DemogRPC.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DemogRPC.API\\DemogRPC.API\\appsettings.json",
+              "RelativeToolTip": "DemogRPC.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-29T17:16:24.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DemogRPC.API\\DemogRPC.API\\Program.cs",
+              "RelativeDocumentMoniker": "DemogRPC.API\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DemogRPC.API\\DemogRPC.API\\Program.cs",
+              "RelativeToolTip": "DemogRPC.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T16:20:24.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductServiceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DemogRPC.API\\DemogRPC.API\\Services\\ProductServiceRepository.cs",
+              "RelativeDocumentMoniker": "DemogRPC.API\\Services\\ProductServiceRepository.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DemogRPC.API\\DemogRPC.API\\Services\\ProductServiceRepository.cs",
+              "RelativeToolTip": "DemogRPC.API\\Services\\ProductServiceRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T16:06:01.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DemogRPC.API.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DemogRPC.API\\DemogRPC.API\\DemogRPC.API.csproj",
+              "RelativeDocumentMoniker": "DemogRPC.API\\DemogRPC.API.csproj",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DemogRPC.API\\DemogRPC.API\\DemogRPC.API.csproj",
+              "RelativeToolTip": "DemogRPC.API\\DemogRPC.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-29T15:48:17.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "product.proto",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\DemogRPC.API\\DemogRPC.API\\Protos\\product.proto",
+              "RelativeDocumentMoniker": "DemogRPC.API\\Protos\\product.proto",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\DemogRPC.API\\DemogRPC.API\\Protos\\product.proto",
+              "RelativeToolTip": "DemogRPC.API\\Protos\\product.proto",
+              "ViewState": "AgIAADcAAAAAAAAAAAAAAEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
+              "WhenOpened": "2025-07-29T15:26:56.403Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
